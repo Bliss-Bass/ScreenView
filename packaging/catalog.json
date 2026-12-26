@@ -1,0 +1,10 @@
+{
+  "package_name": "com.example.screenoverlay",
+  "name": "ScreenView",
+  "category": "core",
+  "delivery": "apk",
+  "settings_activity": "com.example.screenoverlay.SettingsActivity",
+  "summary": "On-screen overlay, capture, and remote view helpers",
+  "image_default": false,
+  "channel": "lineout-24.0"
+}
