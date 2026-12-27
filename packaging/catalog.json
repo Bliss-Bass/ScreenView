@@ -2,9 +2,12 @@
   "package_name": "com.example.screenoverlay",
   "name": "ScreenView",
   "category": "core",
-  "delivery": "apk",
+  "delivery": "zip",
   "settings_activity": "com.example.screenoverlay.SettingsActivity",
   "summary": "On-screen overlay, capture, and remote view helpers",
   "image_default": false,
-  "channel": "lineout-24.0"
+  "channel": "lineout-24.0",
+  "privileged": true,
+  "partition": "system",
+  "reboot": true
 }
