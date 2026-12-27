@@ -9,5 +9,7 @@
   "channel": "lineout-24.0",
   "privileged": true,
   "partition": "system",
-  "reboot": true
+  "reboot": true,
+  "description": "ScreenView provides on-screen overlay, capture, and remote view helpers. Open it from the launcher or its Settings page after install.",
+  "changelog": "Overlay, capture, and remote view helpers."
 }
